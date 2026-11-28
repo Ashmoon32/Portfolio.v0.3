@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashmoon32 | Portfolio</title>
+    <style>
+      html,
+      body {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Times New Roman", Times, serif;
+        min-height: 100vh;
+        background: rgb(195, 185, 185);
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px;
+      }
+
+      input,
+      textarea {
+        padding: 10px;
+        margin: 10px 0px;
+        width: 500px;
+        height: 30px;
+        border: 1px solid black;
+        border-radius: 10px;
+        resize: none;
+      }
+
+      button {
+        padding: 10px;
+        font-weight: bold;
+        font-size: 1rem;
+        border: 1px solid black;
+        border-radius: 10px;
+        width: 100px;
+      }
+
+      button:hover {
+        background-color: black;
+        color: white;
+      }
+
+      a {
+        text-decoration: underline;
+        color: gray;
+      }
+
+      a:hover {
+        cursor: pointer;
+      }
+
+      a:active {
+        color: cyan;
+      }
+
+      nav > ul > li > a {
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        margin-bottom: 20px;
+        background-color: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+      "
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+          max-width: 1200px;
+          margin: auto;
+        "
+      >
+        <h1
+          style="
+            font-family:
+              &quot;Franklin Gothic Medium&quot;, &quot;Arial Narrow&quot;,
+              Arial, sans-serif;
+          "
+        >
+          Ashmoon32
+        </h1>
+        <nav>
+          <ul
+            style="
+              display: flex;
+              justify-content: space-around;
+              gap: 15px;
+              list-style-type: none;
+            "
+          >
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact me</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main
+      style="
+        max-width: 1200px;
+        margin: auto;
+        font-family: sans-serif;
+        font-weight: 500;
+        line-height: normal;
+        word-spacing: 5px;
+        letter-spacing: 2px;
+        background-color: rgb(47, 188, 188);
+        color: black;
+        padding: 20px;
+        border-radius: 15px;
+      "
+    >
+      <section
+        id="home"
+        style="
+          padding: 20px;
+          margin: 30px 20px;
+          background-color: aliceblue;
+          border-radius: 10px;
+          border: 2px solid black;
+        "
+      >
+        <h2>Hi, I am Ashmoon32 aka Min La Pyae Han.</h2>
+        <h4>
+          Just an average IT student from Myanmar who passionates in Software
+          Engineering.
+        </h4>
+      </section>
+
+      <section
+        id="about"
+        style="
+          padding: 20px;
+          margin: 30px 20px;
+          background-color: aliceblue;
+          border-radius: 10px;
+          border: 2px solid black;
+        "
+      >
+        <h2 style="text-decoration: underline; text-align: center">About Me</h2>
+        <p style="line-height: 30px">
+          Hello, I am
+          <q style="font-size: large"
+            ><strong><i>Ashmoon32</i></strong></q
+          >, 21 years old IT student from Myanmar who is trying to become
+          <q
+            ><strong><i>Software Engineer.</i></strong></q
+          >
+          Currently, I am working as a web developer with mostly <b>PHP</b> and
+          also learning <b>Laravel.</b> I think I am more interested in Backend
+          Engineering, Cloud Native Infrastructure but in reality, I can't even
+          center a div without googling. That's all you need to know about me.
+          And also I have nothing to say anymore.
+        </p>
+      </section>
+
+      <section
+        id="projects"
+        style="
+          padding: 10px;
+          margin: 30px 20px;
+          background-color: aliceblue;
+          border-radius: 10px;
+          border: 2px solid black;
+        "
+      >
+        <h2 style="text-decoration: underline; text-align: center">
+          My Projects
+        </h2>
+        <p style="text-align: center">
+          There is no interesting innovation, high level architecutre, clean
+          code well structure and production ready software, web applicaton
+          projects. Some are just tutorial clones , some are just written with
+          AI, some are just none sense shits.
+        </p>
+
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 20px;
+            padding: 10px;
+          "
+        >
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>E-commerce</h3>
+            <p style="height: 100px">
+              Single-vendor E commerce with admin panel full stack web
+              application built with traditional Monolithic way - Laravel,
+              Blade, Tailwind CSS, Alpine.js, MySQL.
+            </p>
+            <p>
+              GitHub Repo -
+              <a href="https://github.com/Ashmoon32/E-commerce.git"
+                >E-commerce</a
+              >
+            </p>
+          </div>
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>User Management System</h3>
+            <p style="height: 100px">
+              Simple PHP projects with Login, Logout Authentication System,
+              Authorization for admin account, profile image file uploading and
+              CRUD
+            </p>
+            <p>
+              GitHub Repo -
+              <a href="https://github.com/Ashmoon32/user-management-system.git"
+                >User Management System</a
+              >
+            </p>
+          </div>
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>Blog</h3>
+            <p style="height: 100px">
+              A complete full stack blog web application with Laravel(Blade) ,
+              Bootstrap and MySQL. Authentication, Authorization, Blog post,
+              comment and so on.
+            </p>
+            <p>
+              GitHub Repo -
+              <a href="https://github.com/Ashmoon32/Blog.git">Blog</a>
+            </p>
+          </div>
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>Personal Finance Tracker</h3>
+            <p style="height: 100px">
+              Even README describes "99.99% vibe coding project with Google
+              Gemini.🙌ಥ_ಥ". So, no description needs.
+            </p>
+            <p>
+              GitHub Repo -
+              <a
+                href="https://github.com/Ashmoon32/Personal_Finance_Tracker.git"
+                >Personal Finance Tracker</a
+              >
+            </p>
+          </div>
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>JS Small Projects</h3>
+            <p style="height: 100px">
+              Collection repo of JavaScript Small projects. It has a live web
+              page on README and can visit those small projects
+            </p>
+            <p>
+              GitHub Repo -
+              <a
+                href="https://github.com/Ashmoon32/JavaScript-Small-Project.git"
+                >JS small projects</a
+              >
+            </p>
+          </div>
+          <div
+            style="
+              background-color: rgb(236, 235, 235);
+              height: 200px;
+              width: 300px;
+              border-radius: 10px;
+              border: 1px solid rgb(212, 133, 133);
+              box-shadow: 4px 4px 8px 5px rgba(74, 73, 73, 0.1);
+              text-align: start;
+              padding: 20px;
+              letter-spacing: normal;
+            "
+          >
+            <h3>Weather app</h3>
+            <p style="height: 100px">
+              Just A simple Weather app that built by following along from
+              youtube tutorial
+            </p>
+            <p>
+              GitHub Repo -
+              <a href="https://github.com/Ashmoon32/Weather-App.git"
+                >Weather app</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        id="contact"
+        style="
+          padding: 20px;
+          margin: 30px 20px;
+          background-color: aliceblue;
+          border-radius: 10px;
+          border: 2px solid black;
+        "
+      >
+        <h2 style="text-decoration: underline; text-align: center">
+          Contact Me
+        </h2>
+        <div
+          style="display: flex; align-items: center; justify-content: center"
+        >
+          <form
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            style="padding: 20px"
+          >
+            <div style="margin-bottom: 10px; padding: 10px 0px">
+              <label for="name">Name: </label><br />
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div style="margin-bottom: 10px; padding: 10px 0px">
+              <label for="email">Email: </label><br />
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <div style="margin-bottom: 10px; padding: 10px 0px">
+              <label for="message">Message: </label><br />
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Send me anything you want even if it doesn't make sense..."
+                required
+                style="height: 100px"
+              ></textarea>
+            </div>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+        <div style="text-align: end">
+          <a href="mailto:nyeinmaung3021@gmail.com">Email</a>
+          <a href="https://github.com/Ashmoon32">GitHub</a>
+        </div>
+      </section>
+    </main>
+    <footer
+      style="
+        background-color: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        margin-top: 20px;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 10px;
+          margin: auto;
+          padding: 20px;
+        "
+      >
+        <small
+          >Hand written portfolio with a little bit of googling about some
+          CSS(hehe&gt;&lt;) by Ashmoon32</small
+        >
+        <div>
+          <a href="mailto:nyeinmaung3021@gmail.com">Email</a> &nbsp; &nbsp;
+          <a href="https://github.com/Ashmoon32">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
