@@ -17,15 +17,22 @@
         scroll-padding-top: 80px;
       }
 
+      /* *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      } */
+
       input,
       textarea {
         padding: 10px;
         margin: 10px 0px;
-        width: 500px;
-        height: 30px;
+        width: 100%;
+        max-width: 500px;
+        min-height: 40px;
         border: 1px solid black;
         border-radius: 10px;
-        resize: none;
+        resize: vertical;
       }
 
       button {
@@ -57,6 +64,31 @@
 
       nav > ul > li > a {
         text-decoration: none;
+      }
+
+      .contact-form-container {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .contact-form {
+        width: 100%;
+        max-width: 560px;
+        padding: 20px;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
       }
     </style>
   </head>
@@ -180,9 +212,9 @@
         <h2 style="text-decoration: underline; text-align: center">
           My Projects
         </h2>
-        <p style="text-align: center">
-          There is no interesting innovation, high level architecutre, clean
-          code well structure and production ready software, web applicaton
+        <p style="text-align: justify">
+          There are no interesting innovations, high level architecutres, clean
+          code well structures and production-ready software, web applicaton
           projects. Some are just tutorial clones , some are just written with
           AI, some are just none sense shits.
         </p>
@@ -366,15 +398,13 @@
         <h2 style="text-decoration: underline; text-align: center">
           Contact Me
         </h2>
-        <div
-          style="display: flex; align-items: center; justify-content: center"
-        >
+        <div class="contact-form-container">
           <form
             name="contact"
             method="POST"
             action="/"
             data-netlify="true"
-            style="padding: 20px"
+            class="contact-form"
           >
             <input type="hidden" name="form-name" value="contact" />
 
@@ -408,7 +438,14 @@
                 style="height: 100px"
               ></textarea>
             </div>
-            <button type="submit">Send</button>
+            <button type="submit" id="submitBtn">Send</button>
+
+            <p
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              style="margin-top: 15px; font-weight: bold"
+            ></p>
           </form>
         </div>
         <div style="text-align: end">
@@ -436,15 +473,58 @@
           padding: 20px;
         "
       >
-        <small
+        <small style="text-align: center"
           >Hand written portfolio with a little bit of googling about some
           CSS(hehe&gt;&lt;) by Ashmoon32</small
         >
-        <div>
+        <div style="margin-bottom: 5px">
           <a href="mailto:nyeinmaung3021@gmail.com">Email</a> &nbsp; &nbsp;
           <a href="https://github.com/Ashmoon32">GitHub</a>
         </div>
       </div>
     </footer>
+
+    <script>
+      const contactForm = document.querySelector(".contact-form");
+      const formStatus = document.getElementById("form-status");
+      const submitBtn = document.getElementById("submitBtn");
+
+      contactForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+        formStatus.textContent = "";
+
+        const formData = FormData(contactForm);
+
+        try {
+          const response = await fetch("/", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/x-www-form-urlencoded",
+            },
+            body: new URLSearchParams(formData).toString(),
+          });
+
+          if (response.ok) {
+            formStatus.textContent =
+              "✓ Message sent successfully! Thank you for contacting me.";
+            formStatus.style.color = "green";
+            contactForm.reset();
+          } else {
+            throw new Error("Submission failed.");
+          }
+        } catch (error) {
+          formStatus.textContent =
+            "Something went wrong. Please try again or email me directly.";
+
+          formStatus.style.color = "red";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send";
+        }
+      });
+    </script>
   </body>
 </html>
